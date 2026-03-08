@@ -123,8 +123,8 @@ async def get_access_token(uid, password):
         "Connection": "close"
     }
     data = {
-        "uid":4601738455
-        "password": BEF5E326FCFB8200DE1D848EA321BD92D4A73BBBD7B2CD99805CA994D2E3E040,
+        "uid": uid,
+        "password": password,
         "response_type": "token",
         "client_type": "2",
         "client_secret": "2ee44819e9b4598845141067b281621874d0d5d7af9d8f7e00c1e54715b7d1e3",
